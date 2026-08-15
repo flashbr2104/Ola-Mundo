@@ -1,4 +1,6 @@
 # Olá, Mundo!
 Primeiro repositório versionado
 
-Repospitório criado durante uma aula do curso em vídeo
+Repositório criado durante uma aula do curso em vídeo
+
+Essa linha, eu adicionei diretamente no SITE!
