@@ -1,5 +1,5 @@
 # Olá, Mundo!
-Primeiro repositório versionado
+Primeiro repositório versionado. Agora, publicado!
 
 Repositório criado durante uma aula do curso em vídeo
 
